@@ -93,6 +93,20 @@ A merchandising or CRM team at a retailer has to decide **which customers to pro
 
 **Also:** customers buy ranges, not single items. The strongest product pairs are variants of one product: the red retrospot and Suki Charlotte bags (lift 10.7), two wooden frame finishes (10.6), and a cluster of six lunch-bag designs (lift 7-8).
 
+## Power BI dashboard
+
+**Page 1: Sales and products.** Revenue, invoices and basket size; revenue by month; seasonality against Canadian retail; top products and countries; products bought together.
+
+![Sales and products](powerbi/screenshots/sales_products.png)
+
+**Page 2: Customers.** RFM segments and their share of revenue, cohort retention, and new vs returning customers by month.
+
+![Customers: segments and retention](powerbi/screenshots/customers.png)
+
+**Page 3: Returns.** Return value and rate, monthly return rate, return rate by country, and the products to review.
+
+![Returns](powerbi/screenshots/returns.png)
+
 ## Recommendation
 
 **Win back the At-risk segment, re-contact Christmas buyers before their next season, and fix three products.**
@@ -172,5 +186,6 @@ retail-customer-value-returns/
     figures/                      charts used in this README
   powerbi/
     retail_customer_value.pbix    the Power BI report (data included, opens without running the scripts)
+    screenshots/                  images of the three report pages
     theme.json                    report colours, matching the notebook charts
 ```
