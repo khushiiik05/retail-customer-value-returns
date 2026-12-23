@@ -58,7 +58,7 @@ A merchandising or CRM team at a retailer has to decide **which customers to pro
    - **Basket analysis:** pair support, confidence and lift for the top 50 products.
    - **Returns review:** which flagged products are still on sale, and which accounts drive returns.
    - **Seasonality:** a monthly index (month ÷ average month × 100) against the two Canadian tables.
-3. **Power BI** (`powerbi/README.md`): star schema over the exported tables, DAX measures, and three pages: sales and products, customers (segments and retention), and returns.
+3. **Power BI** (`powerbi/retail_customer_value.pbix`): star schema over the exported tables, DAX measures, and three pages: sales and products, customers (segments and retention), and returns.
 
 ## Key findings
 
@@ -141,22 +141,25 @@ python scripts/build_database.py  # SQLite load, SQL views, checks, Power BI exp
 jupyter nbconvert --to notebook --execute --inplace notebooks/retail_customer_analysis.ipynb
 ```
 
-Or open the notebook in Jupyter and run all cells. Then follow `powerbi/README.md` to build the report. Every step can be re-run safely, and the results are deterministic.
+Or open the notebook in Jupyter and run all cells. Then open `powerbi/retail_customer_value.pbix` in Power BI Desktop to see the report.
+
+The large tables in `data/processed/` (`fact_invoice.csv`, `fact_product_month.csv`, `dim_customer.csv`, `dim_product.csv`, `product_returns.csv`, `rfm_customers.csv`) are not stored in the repo: the two scripts and the notebook recreate them. Every step can be re-run safely, and the results are deterministic.
 
 The UCI file is fixed. The Statistics Canada tables are live: a later download may add months to 20-10-0056-01 or revise past values, which could shift the Canadian seasonality figures slightly. `MANIFEST.json` records the files used here (retrieved 12 December 2026).
 
 ## Repo layout
 
 ```
-03-retail-customer-value-returns/
+retail-customer-value-returns/
   README.md
   requirements.txt
   scripts/
     download_data.py              fetch + checksum the sources, workbook to CSV
     build_database.py             load to SQLite, run sql/, check, export
   data/
-    raw/                          untouched downloads (git-ignored) + MANIFEST.json
-    processed/                    tables for Power BI, segments, cohorts, pairs, seasonality
+    raw/                          MANIFEST.json only (the downloads themselves are git-ignored)
+    processed/                    summary tables: KPIs, segments, cohorts, pairs, seasonality
+                                  (the large tables are git-ignored and rebuilt by the scripts)
     retail.db                     SQLite database (git-ignored, rebuilt by the script)
   sql/
     01_staging.sql                sheet overlap, codes, countries, line types, Canadian series
@@ -168,7 +171,6 @@ The UCI file is fixed. The Statistics Canada tables are live: a later download m
     retail_customer_analysis.ipynb  RFM, cohorts, basket pairs, returns, seasonality
     figures/                      charts used in this README
   powerbi/
-    README.md                     build guide: tables, relationships, DAX, pages
+    retail_customer_value.pbix    the Power BI report (data included, opens without running the scripts)
     theme.json                    report colours, matching the notebook charts
-  memo.pdf                        one-page recommendation (to do)
 ```
