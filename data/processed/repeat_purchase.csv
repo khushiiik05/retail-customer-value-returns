@@ -1,0 +1,7 @@
+sort_order,customer_group,measure,customers,repeat_customers,repeat_share
+1,All customers,Customers with 2+ invoices,5851,4230,0.723
+2,United Kingdom,Customers with 2+ invoices,5334,3864,0.7244
+3,Rest of Europe,Customers with 2+ invoices,451,332,0.7361
+4,Rest of world,Customers with 2+ invoices,60,30,0.5
+5,Unspecified,Customers with 2+ invoices,6,4,0.6667
+6,"New customers, Jan 2010 to Sep 2011",Buy again within 90 days of first purchase,4303,1869,0.4343

@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw downloads and the CSV converted from them: rebuilt by scripts/download_data.py
+# (MANIFEST.json is kept)
+data/raw/*
+!data/raw/MANIFEST.json
+
+# SQLite database: rebuilt by scripts/build_database.py
+*.db
+
+# Large generated tables (rebuilt by the scripts and notebook).
+# The small summary tables in data/processed/ stay in the repo.
+data/processed/fact_product_month.csv
+data/processed/fact_invoice.csv
+data/processed/dim_product.csv
+data/processed/dim_customer.csv
+data/processed/product_returns.csv
+data/processed/rfm_customers.csv
+
+# Power BI temp files
+powerbi/*.pbix.bak
+~$*
+
+# OS / editor files
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env

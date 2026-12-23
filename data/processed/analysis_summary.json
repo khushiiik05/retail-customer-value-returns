@@ -1,0 +1,67 @@
+{
+  "revenue_gbp": 19351018.69,
+  "return_rate": 0.0191,
+  "customers": 5851,
+  "segments": {
+    "Champions": {
+      "customers": 1467,
+      "revenue_share": 0.7,
+      "return_rate": 0.0191
+    },
+    "Loyal": {
+      "customers": 1215,
+      "revenue_share": 0.144,
+      "return_rate": 0.021
+    },
+    "New or promising": {
+      "customers": 830,
+      "revenue_share": 0.0292,
+      "return_rate": 0.0198
+    },
+    "At risk": {
+      "customers": 828,
+      "revenue_share": 0.0894,
+      "return_rate": 0.0425
+    },
+    "Lost": {
+      "customers": 1511,
+      "revenue_share": 0.0374,
+      "return_rate": 0.0218
+    }
+  },
+  "retention_new_cohorts": {
+    "month_1": 0.2089,
+    "month_3": 0.2112,
+    "month_6": 0.1848,
+    "month_12": 0.1842
+  },
+  "returns_review_still_on_sale": {
+    "Review: customer": {
+      "products": 54,
+      "return_value": 78451.74,
+      "excess_return_value": 62331.8
+    },
+    "Review: product": {
+      "products": 36,
+      "return_value": 47091.13,
+      "excess_return_value": 30985.45
+    }
+  },
+  "at_risk_shortlist": {
+    "customers": 333,
+    "revenue_gbp": 1160541.62
+  },
+  "top6_accounts_share_of_returns": 0.2159,
+  "top_pair_by_lift": {
+    "a": "RED RETROSPOT CHARLOTTE BAG",
+    "b": "CHARLOTTE BAG SUKI DESIGN",
+    "lift": 10.68
+  },
+  "seasonality": {
+    "retailer_peak_month": "Nov",
+    "retailer_peak_index": 182.7,
+    "canada_same_months_peak_month": "Dec",
+    "canada_same_months_peak_index": 113.2,
+    "correlation_same_months": 0.334
+  }
+}

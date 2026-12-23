@@ -1,0 +1,44 @@
+country,region,revenue,revenue_share,invoices,customers,avg_basket_value,return_value,return_rate
+United Kingdom,United Kingdom,16518701.99,0.8536,36093,5334,457.67,297620.69,0.018
+Ireland,Rest of Europe,615517.97,0.0318,579,3,1063.07,12110.87,0.0197
+Netherlands,Rest of Europe,549775.06,0.0284,216,22,2545.25,3677.98,0.0067
+Germany,Rest of Europe,383727.77,0.0198,753,107,509.6,8595.59,0.0224
+France,Rest of Europe,310051.58,0.016,595,93,521.1,16425.24,0.053
+Australia,Rest of world,167565.91,0.0087,86,15,1948.44,1216.26,0.0073
+Spain,Rest of Europe,97818.07,0.0051,144,38,679.29,12955.19,0.1324
+Switzerland,Rest of Europe,93656.69,0.0048,83,22,1128.39,716.33,0.0076
+Sweden,Rest of Europe,86115.04,0.0045,98,19,878.72,1735.97,0.0202
+Denmark,Rest of Europe,67422.69,0.0035,42,12,1605.3,4067.1,0.0603
+Belgium,Rest of Europe,57012.67,0.0029,143,29,398.69,394.28,0.0069
+Portugal,Rest of Europe,47282.62,0.0024,84,22,562.89,506.03,0.0107
+Channel Islands,Rest of Europe,43155.23,0.0022,53,13,814.25,1303.52,0.0302
+Japan,Rest of world,42837.55,0.0022,27,10,1586.58,3090.78,0.0722
+Norway,Rest of Europe,38575.36,0.002,39,12,989.11,161.68,0.0042
+Italy,Rest of Europe,28951.95,0.0015,59,17,490.71,710.7,0.0245
+Finland,Rest of Europe,25180.1,0.0013,54,13,466.3,90.44,0.0036
+Cyprus,Rest of Europe,24364.39,0.0013,34,11,716.6,246.65,0.0101
+Austria,Rest of Europe,20207.01,0.001,39,13,518.13,135.41,0.0067
+Greece,Rest of Europe,18711.19,0.001,18,5,1039.51,50.7,0.0027
+Hong Kong,Rest of world,13875.25,0.0007,9,0,1541.69,10.95,0.0008
+Singapore,Rest of world,13158.16,0.0007,8,1,1644.77,0.0,0.0
+Israel,Rest of world,11334.66,0.0006,10,4,1133.47,227.44,0.0201
+Unspecified,Unspecified,10936.01,0.0006,24,6,455.67,22.0,0.002
+United Arab Emirates,Rest of world,10235.07,0.0005,12,4,852.92,606.92,0.0593
+Poland,Rest of Europe,10045.69,0.0005,27,6,372.06,205.76,0.0205
+United States,Rest of world,7920.01,0.0004,16,8,495.0,2080.32,0.2627
+Iceland,Rest of Europe,4921.53,0.0003,8,1,615.19,0.0,0.0
+Lithuania,Rest of Europe,4892.68,0.0003,6,1,815.45,0.0,0.0
+Malta,Rest of Europe,4757.34,0.0002,7,2,679.62,90.12,0.0189
+Canada,Rest of world,4332.1,0.0002,7,5,618.87,0.0,0.0
+South Africa,Rest of world,3369.03,0.0002,3,2,1123.01,0.0,0.0
+Bahrain,Rest of world,3109.79,0.0002,10,2,310.98,248.24,0.0798
+Thailand,Rest of world,3070.54,0.0002,2,1,1535.27,0.0,0.0
+Lebanon,Rest of world,1905.58,0.0001,2,1,952.79,0.0,0.0
+Brazil,Rest of world,1411.87,0.0001,2,2,705.93,0.0,0.0
+Bermuda,Rest of world,1253.14,0.0001,1,0,1253.14,0.0,0.0
+European Community,Rest of Europe,1159.25,0.0001,3,1,386.42,8.5,0.0073
+Korea,Rest of world,1118.51,0.0001,2,2,559.25,168.69,0.1508
+Czech Republic,Rest of Europe,786.74,0.0,2,1,393.37,115.02,0.1462
+West Indies,Rest of world,536.41,0.0,1,1,536.41,0.0,0.0
+Saudi Arabia,Rest of world,145.92,0.0,1,1,145.92,14.75,0.1011
+Nigeria,Rest of world,112.57,0.0,1,1,112.57,147.05,1.3063

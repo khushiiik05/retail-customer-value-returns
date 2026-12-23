@@ -1,0 +1,68 @@
+{
+  "retrieved_utc": "2026-12-12T13:33:24+00:00",
+  "sources": [
+    {
+      "name": "Online Retail II (UCI Machine Learning Repository)",
+      "page": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+      "url": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+      "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credit": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D. Changes: the two yearly sheets are stacked into one CSV; all cleaning is done in SQL views, and the raw file is not modified.",
+      "files": {
+        "online_retail_ii.zip": {
+          "bytes": 45622418,
+          "sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb"
+        },
+        "online_retail_II.xlsx": {
+          "bytes": 45622278,
+          "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+        },
+        "online_retail_II.csv": {
+          "bytes": 110279419,
+          "sha256": "413eef17f47d4fdb8beb80cd6b8f4ffa7f287abda4603172032e1ecfee11c2a3"
+        }
+      }
+    },
+    {
+      "name": "Monthly retail trade sales by province and territory (Table 20-10-0056-01)",
+      "page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010005601",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/20100056-eng.zip",
+      "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/terms-conditions/open-licence)",
+      "credit": "Adapted from Statistics Canada, Table 20-10-0056-01 Monthly retail trade sales by province and territory. This does not constitute an endorsement by Statistics Canada of this product.",
+      "files": {
+        "20100056-eng.zip": {
+          "bytes": 1246171,
+          "sha256": "86f2fe8316bfa9cd2e4853db32b48d38f3acf09a9d79bd8bda5ca63aa8657591"
+        },
+        "20100056.csv": {
+          "bytes": 16589769,
+          "sha256": "b1d5453abccecbe0f4d5bf073f7a0c2c33340d2fa4a77594222400b7f49e3823"
+        },
+        "20100056_MetaData.csv": {
+          "bytes": 5735,
+          "sha256": "8a69e05143c64624c4ddb8a67a292ab95ac59551d4a0bee5b4ed1b4357ee5941"
+        }
+      }
+    },
+    {
+      "name": "Retail trade sales by province and territory, inactive (Table 20-10-0008-01, archived)",
+      "page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010000801",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/20100008-eng.zip",
+      "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/terms-conditions/open-licence)",
+      "credit": "Adapted from Statistics Canada, Table 20-10-0008-01 Retail trade sales by province and territory (archived). This does not constitute an endorsement by Statistics Canada of this product.",
+      "files": {
+        "20100008-eng.zip": {
+          "bytes": 2005708,
+          "sha256": "c3eb9c0cbd9e0a5e2c4e955c12d88c68808568b4c69fbaefe02d113778846b37"
+        },
+        "20100008.csv": {
+          "bytes": 23388078,
+          "sha256": "6be10e6baf7d162ce596b55ef663f6d94038fbfc0e86a761debc37c3c4301e44"
+        },
+        "20100008_MetaData.csv": {
+          "bytes": 5593,
+          "sha256": "b6a84796fae241efa7fad70663bebfb9414ef7d9fd944cc7888cf564e1f3edc0"
+        }
+      }
+    }
+  ]
+}

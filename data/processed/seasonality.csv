@@ -1,0 +1,49 @@
+month,month_num,series,seasonality_index
+Jan,1,"Retailer, Dec 2009 - Nov 2011",76.6
+Feb,2,"Retailer, Dec 2009 - Nov 2011",66.5
+Mar,3,"Retailer, Dec 2009 - Nov 2011",92.2
+Apr,4,"Retailer, Dec 2009 - Nov 2011",73.8
+May,5,"Retailer, Dec 2009 - Nov 2011",87.3
+Jun,6,"Retailer, Dec 2009 - Nov 2011",90.3
+Jul,7,"Retailer, Dec 2009 - Nov 2011",83.6
+Aug,8,"Retailer, Dec 2009 - Nov 2011",88.5
+Sep,9,"Retailer, Dec 2009 - Nov 2011",120.0
+Oct,10,"Retailer, Dec 2009 - Nov 2011",138.6
+Nov,11,"Retailer, Dec 2009 - Nov 2011",182.7
+Dec,12,"Retailer, Dec 2009 - Nov 2011",99.8
+Jan,1,"Canada retail, same months",83.3
+Feb,2,"Canada retail, same months",78.6
+Mar,3,"Canada retail, same months",95.7
+Apr,4,"Canada retail, same months",100.3
+May,5,"Canada retail, same months",105.6
+Jun,6,"Canada retail, same months",107.4
+Jul,7,"Canada retail, same months",106.0
+Aug,8,"Canada retail, same months",103.5
+Sep,9,"Canada retail, same months",102.0
+Oct,10,"Canada retail, same months",101.2
+Nov,11,"Canada retail, same months",103.1
+Dec,12,"Canada retail, same months",113.2
+Jan,1,"Canada retail e-commerce, 2023-2025",85.3
+Feb,2,"Canada retail e-commerce, 2023-2025",79.5
+Mar,3,"Canada retail e-commerce, 2023-2025",93.2
+Apr,4,"Canada retail e-commerce, 2023-2025",94.8
+May,5,"Canada retail e-commerce, 2023-2025",102.1
+Jun,6,"Canada retail e-commerce, 2023-2025",97.8
+Jul,7,"Canada retail e-commerce, 2023-2025",92.9
+Aug,8,"Canada retail e-commerce, 2023-2025",93.0
+Sep,9,"Canada retail e-commerce, 2023-2025",98.5
+Oct,10,"Canada retail e-commerce, 2023-2025",101.9
+Nov,11,"Canada retail e-commerce, 2023-2025",130.0
+Dec,12,"Canada retail e-commerce, 2023-2025",131.1
+Jan,1,"Canada retail (all), 2023-2025",84.4
+Feb,2,"Canada retail (all), 2023-2025",82.5
+Mar,3,"Canada retail (all), 2023-2025",96.0
+Apr,4,"Canada retail (all), 2023-2025",99.7
+May,5,"Canada retail (all), 2023-2025",109.3
+Jun,6,"Canada retail (all), 2023-2025",104.6
+Jul,7,"Canada retail (all), 2023-2025",104.4
+Aug,8,"Canada retail (all), 2023-2025",104.5
+Sep,9,"Canada retail (all), 2023-2025",99.6
+Oct,10,"Canada retail (all), 2023-2025",104.1
+Nov,11,"Canada retail (all), 2023-2025",104.8
+Dec,12,"Canada retail (all), 2023-2025",106.1

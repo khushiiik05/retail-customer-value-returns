@@ -1,0 +1,6 @@
+# Python 3.11+ (built and tested on 3.12.10)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+python-calamine==0.10.0  # fast reader for the 1M-row .xlsx workbook UCI ships
+jupyter==1.1.1       # notebook, nbconvert, ipykernel

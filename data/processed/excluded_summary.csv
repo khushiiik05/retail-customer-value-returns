@@ -1,0 +1,10 @@
+reason,lines,value
+Postage and carriage,3789,433410.51
+Order correction: cancellation line,1332,-349935.77
+Order correction: sale line,1332,349935.77
+Fees and commission,152,-264936.18
+Bad-debt adjustment (A invoices),6,-147614.08
+Manual entry or adjustment,1748,-94249.76
+Gift voucher,101,1686.61
+Test,17,203.5
+Zero or negative price (product lines),5973,0.0

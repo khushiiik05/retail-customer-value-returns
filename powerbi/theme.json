@@ -1,0 +1,7 @@
+{
+  "name": "Retail customer value and returns",
+  "dataColors": ["#257de0", "#f47230", "#00b894"],
+  "foreground": "#191919",
+  "background": "#ffffff",
+  "tableAccent": "#257de0"
+}

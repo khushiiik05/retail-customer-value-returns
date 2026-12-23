@@ -1,0 +1,6 @@
+segment,segment_order,customers,revenue,returns,median_recency_days,median_invoices,median_revenue,customer_share,revenue_share,return_rate
+Champions,1,1467,11742148.635,223803.67,17.0,10.0,3352.7,0.2507,0.7,0.0191
+Loyal,2,1215,2415858.015,50796.81,73.0,4.0,1194.73,0.2077,0.144,0.021
+New or promising,3,830,489445.533,9688.2,54.0,1.0,364.61,0.1419,0.0292,0.0198
+At risk,4,828,1499933.262,63744.96,374.0,4.0,1015.49,0.1415,0.0894,0.0425
+Lost,5,1511,627619.782,13670.71,433.0,1.0,280.53,0.2582,0.0374,0.0218
